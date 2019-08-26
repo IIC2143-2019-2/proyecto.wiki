@@ -2,11 +2,11 @@
 
 En esta wiki podrán encontrar temas importantes para el set-up y el comienzo de su proyecto semestral, específicamente:
 
-* [¿Que es docker?](https://github.com/IIC2143-2019-2/proyecto/wiki/%C2%BFQue-es-Docker%3F) 🐳 
-* [¿Que es Heroku?](https://github.com/IIC2143-2019-2/proyecto/wiki/Heroku)
-* [Git y buenas prácticas](https://github.com/IIC2143-2019-2/proyecto/wiki/How-to-Git)
 * [Ruby on Rails](https://github.com/IIC2143-2019-2/proyecto/wiki/Ruby-on-Rails) 💎 
+* [¿Que es docker?](https://github.com/IIC2143-2019-2/proyecto/wiki/%C2%BFQue-es-Docker%3F) 🐳 
 * [Máquina virtual y otras soluciones](https://github.com/IIC2143-2019-2/proyecto/wiki/M%C3%A1quina-Virtual)
+* [Git y buenas prácticas](https://github.com/IIC2143-2019-2/proyecto/wiki/How-to-Git)
+* [¿Que es Heroku?](https://github.com/IIC2143-2019-2/proyecto/wiki/Heroku)
 
 ## Contexto
 
